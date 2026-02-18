@@ -1,5 +1,8 @@
 # Object Detection in Baggage Using Classical Vision
 
+## Data
+Data can be found at https://www.kaggle.com/competitions/vic-vision-par-ordinateur-object-detection-in-baggage-using-classic/data
+
 ## Description
 Object detection is a standard task in computer vision. Here we will focus on detecting several classes of
 dangerous objects (hammers, knives, guns, wrenches, handcuffs and bullets) in x-ray scan of luggage. The task
